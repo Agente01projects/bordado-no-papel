@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fio &amp; Papel — Moldes de Bordado no Papel prontos pra imprimir</title>
+<meta name="description" content="Mais de 200 moldes prontos pra imprimir, com os furos já marcados, a cor da linha indicada e o tempo estimado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!--
+  CONFIG RÁPIDA
+  1. Troque os links em CHECKOUT (essencial, combo a R$37,90 e combo_desc a R$27,90 do popup) no <script> do final.
+  2. VSL: vsl.mp4 + vsl-poster.jpg na mesma pasta do index.html (troque o src se hospedar o vídeo em outro lugar).
+  3. Preencha os depoimentos reais na seção #prova (remova os placeholders).
+  4. Seção #urgencia está com o atributo "hidden": só remova se houver bônus com DATA real.
+  5. Headlines alternativas pra teste A/B:
+     Variação A: "Pare o feed. Pegue uma agulha." / "Bordado no papel: o hobby que desacelera de verdade."
+     Variação C: "Um hobby que acalma. Uma renda que aparece depois." / "Moldes de bordado no papel: imprima em qualquer impressora e comece hoje."
+-->
+
+<style>
+:root{
+  --bg:#FBF6EF; --bg2:#F3E9DC; --ink:#2B211B; --muted:#6B5A4E;
+  --terra:#B8583A; --terra-d:#9A4429; --line:#E4D5C3; --card:#FFFDF9;
+  --ok:#4F7A4A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+section.alt{background:var(--bg2)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(30px,8vw,44px);font-weight:700}
+h2{font-size:clamp(24px,6vw,32px);font-weight:700;margin-bottom:20px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px}
+p{margin-bottom:14px}
+p:last-child{margin-bottom:0}
+em{color:var(--muted)}
+strong{font-weight:700}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);margin-bottom:12px}
+
+/* HERO */
+.hero{position:relative;padding:40px 0 48px;text-align:center;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(251,246,239,.6) 0%,rgba(251,246,239,.72) 30%,rgba(251,246,239,.86) 72%,var(--bg) 100%)}
+@media(prefers-reduced-motion:reduce){.hero-bg{display:none}.hero{background:url(hero/hero-mobile-poster.jpg) center/cover}}
+.hero h1{margin-bottom:12px}
+.hero .lead{font-size:18px;color:var(--muted);font-style:italic;margin-bottom:22px}
+.vsl{position:relative;width:100%;max-width:340px;margin:0 auto 22px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#2B211B;box-shadow:0 18px 40px -18px rgba(43,33,27,.5)}
+.vsl iframe,.vsl video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vsl-unmute{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:16% !important;gap:6px;border:0;cursor:pointer;color:#fff;font:inherit;text-align:center;background:linear-gradient(180deg,rgba(43,33,27,.55),rgba(43,33,27,.1) 55%,rgba(43,33,27,0));padding:20px}
+.vsl-unmute strong{font-size:20px;line-height:1.2;background:var(--terra);padding:8px 14px;border-radius:10px;box-shadow:0 8px 20px -8px rgba(0,0,0,.6)}
+.vsl-unmute span:last-child{font-size:15px;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.vsl-ico{width:64px;height:64px;border-radius:50%;background:var(--terra);display:grid;place-items:center;margin-bottom:6px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(184,88,58,.7)}70%{box-shadow:0 0 0 18px rgba(184,88,58,0)}100%{box-shadow:0 0 0 0 rgba(184,88,58,0)}}
+.vsl-unmute.off{display:none}
+.vsl .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#F3E9DC;font-size:14px}
+.vsl .play{width:64px;height:64px;border-radius:50%;background:var(--terra);display:grid;place-items:center}
+.vsl .play:after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.sub{font-size:17px;margin-bottom:24px}
+
+/* CTA */
+.cta{display:block;width:100%;max-width:420px;margin:0 auto;padding:18px 22px;border-radius:14px;background:var(--terra);color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:18px;letter-spacing:.01em;box-shadow:0 10px 24px -10px rgba(184,88,58,.7);transition:transform .15s,background .15s}
+.cta:hover{background:var(--terra-d);transform:translateY(-1px)}
+.cta:active{transform:translateY(1px)}
+.micro{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
+.cta-block{margin-top:32px}
+
+/* LISTS */
+.pain{list-style:none;margin:18px 0}
+.pain li{position:relative;padding:12px 0 12px 30px;border-bottom:1px solid var(--line)}
+.pain li:before{content:"";position:absolute;left:4px;top:21px;width:10px;height:10px;border-radius:50%;background:var(--terra)}
+.callout{margin-top:20px;padding:18px 20px;border-left:4px solid var(--terra);background:var(--card);border-radius:0 12px 12px 0;font-weight:500}
+
+.mech{display:grid;gap:14px;margin:22px 0}
+.mech div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.mech b{color:var(--terra)}
+
+.benefits{list-style:none;display:grid;gap:12px}
+.benefits li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 50px;position:relative}
+.benefits li:before{content:"✓";position:absolute;left:16px;top:15px;width:24px;height:24px;border-radius:50%;background:var(--ok);color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center}
+
+/* PROVA */
+.testis{display:grid;gap:14px}
+.testi{background:var(--card);border:1px dashed var(--terra);border-radius:14px;padding:18px;color:var(--muted);font-size:15px}
+
+/* OFERTA */
+.offer{background:var(--card);border:2px solid var(--terra);border-radius:20px;padding:26px 22px;box-shadow:0 20px 40px -24px rgba(43,33,27,.35)}
+.offer .item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.offer .item:last-of-type{border-bottom:0}
+.offer .tick{flex:0 0 24px;height:24px;border-radius:50%;background:var(--ok);color:#fff;font-size:18px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.offer .item small{display:block;color:var(--muted);font-size:15px}
+.price{text-align:center;border-top:2px dashed var(--line);margin-top:10px;padding-top:20px}
+.price .lbl{font-size:0px;color:var(--muted)}
+.price .val{font-family:Fraunces,serif;font-size:52px;font-weight:700;color:var(--terra);line-height:1.1}
+.price .det{font-size:15px;color:var(--muted);margin:6px 0 20px}
+
+/* OBJEÇÕES / FAQ */
+.obj{display:grid;gap:14px}
+.obj div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.obj h3{font-size:18px;font-family:Inter,sans-serif}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px 46px 16px 18px;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:18px;top:12px;font-size:22px;color:var(--terra);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 18px 16px;color:var(--muted)}
+
+/* GARANTIA */
+.guarantee{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.seal{flex:0 0 84px;height:84px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;text-align:center;font-family:Fraunces,serif;font-weight:700;line-height:1;box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 6px var(--terra)}
+.seal span{display:block;font-size:30px}
+.seal small{font-family:Inter,sans-serif;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+
+.plan{position:relative;margin-bottom:22px;padding-top:34px;border-color:var(--line)}
+.plan.featured{border-color:var(--terra)}
+.plan .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:6px 14px;border-radius:999px}
+.plan.featured .tag{background:var(--terra)}
+.plan .val{font-size:44px}.val-de{font-size:14px;color:var(--muted);margin-bottom:2px}.val-de s{color:#b55;font-weight:600;text-decoration-thickness:2px}.promo-tag{display:inline-block;background:#c0392b;color:#fff;font-size:11px;font-weight:700;letter-spacing:.07em;padding:4px 10px;border-radius:999px;margin-bottom:8px;text-align:center}
+.cta-ghost{background:transparent;color:var(--terra);border:2px solid var(--terra);box-shadow:none}
+.cta-ghost:hover{background:var(--terra);color:#fff}
+.gal-sec{padding-bottom:40px}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 12px;scrollbar-width:none;max-width:1100px;margin:0 auto}
+.gallery::-webkit-scrollbar{display:none}
+.gallery figure{flex:0 0 auto;scroll-snap-align:center;margin:0}
+.gallery img{display:block;height:230px;width:auto;border-radius:16px;box-shadow:0 14px 30px -18px rgba(43,33,27,.55)}
+.gallery figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
+.gal-hint{text-align:center;font-size:13px;color:var(--muted);margin-top:4px}
+@media(min-width:768px){.gallery img{height:380px}.gal-hint{display:none}}
+.pop{position:fixed;inset:0;z-index:50;background:rgba(43,33,27,.6);display:none;align-items:center;justify-content:center;padding:18px}
+.pop.on{display:flex;animation:popIn .25s ease}
+@keyframes popIn{from{opacity:0}to{opacity:1}}
+.pop-box{position:relative;background:var(--card);border-radius:20px;max-width:400px;width:100%;padding:34px 22px 22px;text-align:center;border:2px solid var(--terra);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.pop-box .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--terra);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.pop-box h2{font-size:24px;margin-bottom:10px}
+.pop-box p{font-size:16px;color:var(--muted)}
+.pop-preco{display:flex;align-items:baseline;justify-content:center;gap:12px;margin:14px 0 18px}
+.pop-preco s{color:var(--muted);font-size:18px}
+.pop-preco b{font-family:Fraunces,serif;font-size:44px;color:var(--terra)}
+.pop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--muted);cursor:pointer}
+.pop-nao{display:block;margin-top:14px;font-size:14px;color:var(--muted)}
+.urg{background:var(--ink);color:#F3E9DC;border-radius:18px;padding:24px}
+.urg h2{color:#fff}
+
+.final{text-align:center}
+.final .big{font-family:Fraunces,serif;font-size:26px;font-weight:700;margin:20px 0}
+.ps p{font-size:16px}
+
+footer{padding:32px 0 100px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+
+/* sticky mobile cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,239,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s;z-index:20}
+.sticky.on{transform:none}
+.sticky .cta{padding:14px;font-size:16px}
+@media(min-width:768px){.sticky{display:none}body{font-size:18px}}
+</style>
+</head>
+<body>
+
+<!-- 1. HEADLINE (Variação B) + 2. SUBHEADLINE + VSL + 4. CTA PRIMÁRIO -->
+<header class="hero">
+  <video class="hero-bg" id="heroBg" autoplay muted loop playsinline preload="auto" poster="hero/hero-mobile-poster.jpg" aria-hidden="true"></video>
+  <div class="wrap">
+    <span class="eyebrow">Fio &amp; Papel · Moldes de Bordado no Papel</span>
+    <h1>Imprima, fure e comece a bordar.</h1>
+    <p class="lead">+200 moldes com os furos marcados, a cor da linha e o tempo de cada um.</p>
+
+    <div class="vsl" id="vsl">
+      <video id="vslVideo" src="vsl.mp4" poster="vsl-poster.jpg" autoplay muted playsinline preload="auto"></video>
+      <button class="vsl-unmute" id="vslUnmute" type="button" aria-label="Ativar o som do vídeo">
+        <span class="vsl-ico"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span>
+        <strong>Seu vídeo já começou</strong>
+        <span>Toque aqui para ouvir</span>
+      </button>
+    </div>
+
+    <p class="sub">Mais de 200 moldes prontos pra imprimir — com os furos já marcados, a cor da linha indicada e o tempo estimado. Sem desenhar, sem riscador, sem nenhum material caro.</p>
+
+    <a class="cta" href="#oferta">QUERO MEU PACK AGORA</a>
+    <p class="micro">Acesso imediato após o pagamento • Garantia de 5 dias</p>
+  </div>
+</header>
+
+<!-- 9. OFERTA (logo abaixo do hero) -->
+<section id="oferta">
+  <div class="wrap">
+    <h2>Escolha seu pack:</h2>
+
+    <div class="offer plan featured">
+      <span class="tag">PACK COMPLETO + NATAL</span>
+      <span class="promo-tag">🎄 PROMOÇÃO EXCLUSIVA FIM DE ANO</span>
+      <div class="item"><span class="tick">✓</span><div><strong>Pack com +200 moldes de bordado no papel (PDF)</strong><small>Flores e natureza • Palavras e frases • Animais • Datas comemorativas • Marcadores de livro • Miniaturas</small></div></div>
+      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Kit de Fotos com Celular</strong><small>Como fotografar bordados pra vender mais online</small></div></div>
+      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Bordados pra Natal</strong><small>Moldes temáticos de Natal pra bordar, presentear e vender na época mais forte do ano</small></div></div>
+      <div class="price">
+        <div class="val-de">de <s>R$&nbsp;117,90</s> por</div>
+        <div class="val">R$ 37,90</div>
+        <div class="det">Pagamento único • Pix, cartão ou boleto<br>Acesso imediato após a confirmação</div>
+        <a class="cta js-checkout" data-plan="combo" href="#">QUERO O PACK COMPLETO</a>
+        <p class="micro">Garantia de 5 dias</p>
+      </div>
+    </div>
+
+    <div class="offer plan">
+      <span class="tag">PACK ESSENCIAL</span>
+      <span class="promo-tag">🎄 PROMOÇÃO EXCLUSIVA FIM DE ANO</span>
+      <div class="item"><span class="tick">✓</span><div><strong>Pack com +200 moldes de bordado no papel (PDF)</strong><small>Flores e natureza • Palavras e frases • Animais • Datas comemorativas • Marcadores de livro • Miniaturas</small></div></div>
+      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Kit de Fotos com Celular</strong><small>Como fotografar bordados pra vender mais online</small></div></div>
+      <div class="price">
+        <div class="val-de">de <s>R$&nbsp;69,90</s> por</div>
+        <div class="val">R$ 19,90</div>
+        <div class="det">Pagamento único • Pix, cartão ou boleto<br>Acesso imediato após a confirmação</div>
+        <a class="cta cta-ghost js-checkout" data-plan="essencial" href="#">QUERO O PACK ESSENCIAL</a>
+        <p class="micro">Garantia de 5 dias</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ABERTURA / PROPOSTA DE VALOR -->
+<section class="alt">
+  <div class="wrap">
+    <p>Você provavelmente já tentou aprender bordado antes.<br>
+    Comprou material, começou, perdeu o fio no meio do caminho.<br>
+    Ou então nunca chegou nem a tentar — porque sempre pareceu complicado demais.</p>
+    <p><strong>Bordado no papel muda isso.</strong></p>
+    <p>Você imprime o molde, fura os pontos que já estão marcados e borda direto no papel. Não precisa desenhar nada. Não precisa de riscador, caneta ou qualquer técnica especial.</p>
+    <p>Só você, a agulha, a linha — e um molde que já diz exatamente o que fazer.</p>
+  </div>
+</section>
+
+<!-- 5. IDENTIFICAÇÃO DA DOR -->
+<section>
+  <div class="wrap">
+    <h2>Você se identifica com alguma dessas situações?</h2>
+    <ul class="pain">
+      <li>Você abre o celular pra "só checar uma coisa" e 40 minutos depois ainda está ali</li>
+      <li>Você tem hobbies pela metade — crochê no armário, aquarela na gaveta, curso parado</li>
+      <li>Você quer algo pra fazer com as mãos, mas tudo parece precisar de curso, kit e tempo que você não tem</li>
+      <li>Você já viu bordados lindos na internet e pensou <em>"isso não é pra mim"</em></li>
+      <li>Você gostaria de uma renda extra em casa, mas sem vender produto físico nem fazer live</li>
+    </ul>
+    <p class="callout">Não é falta de vontade. É falta de um começo que realmente seja simples.</p>
+  </div>
+</section>
+
+<!-- 6. APRESENTAÇÃO DA SOLUÇÃO -->
+<section class="alt">
+  <div class="wrap">
+    <h2>O molde de bordado no papel resolve exatamente isso.</h2>
+    <p>Cada molde vem com três informações que eliminam qualquer dúvida antes de começar:</p>
+    <div class="mech">
+      <div><b>→ Os furos já marcados</b> — você fura os pontos marcados e borda direto no papel, ponto a ponto. Sem medo de errar o desenho.</div>
+      <div><b>→ A sugestão de cor da linha</b> — sem ficar na dúvida sobre qual cor usar. O molde já indica.</div>
+      <div><b>→ O tempo estimado</b> — você sabe antes de começar se é uma peça de 20 minutos ou de 2 horas. Nada de surpresa no meio do caminho.</div>
+    </div>
+    <p><strong>Você imprime, fura, borda. É isso.</strong></p>
+  </div>
+</section>
+
+<!-- GALERIA DE PEÇAS -->
+<section class="gal-sec">
+  <div class="wrap">
+    <h2>Veja o que dá pra fazer com os moldes:</h2>
+  </div>
+  <div class="gallery">
+    <figure><img src="img/peca1.webp" width="1100" height="733" alt="Tag de papel bordada com flores lilás e vermelha" loading="lazy"><figcaption>Tag floral</figcaption></figure>
+    <figure><img src="img/peca3.webp" width="1100" height="733" alt="Cartão de papel bordado com a palavra Gratidão" loading="lazy"><figcaption>Cartão "Gratidão"</figcaption></figure>
+    <figure><img src="img/peca2.webp" width="733" height="1100" alt="Marcador de livro bordado com galho de folhas em tons de outono" loading="lazy"><figcaption>Marcador de outono</figcaption></figure>
+    <figure><img src="img/peca4.webp" width="1100" height="733" alt="Marcador de livro bordado com flores do campo" loading="lazy"><figcaption>Marcador flores do campo</figcaption></figure>
+  </div>
+  <p class="gal-hint">Arraste pro lado →</p>
+</section>
+
+<!-- 7. BENEFÍCIOS -->
+<section>
+  <div class="wrap">
+    <ul class="benefits">
+      <li><strong>Comece hoje, sem esperar nada chegar</strong> — tudo é digital. Baixou, imprimiu, já dá pra bordar.</li>
+      <li><strong>Funciona em qualquer impressora</strong> — papel A4 mais grosso (papel cartão), impressora de casa ou da gráfica do bairro.</li>
+      <li><strong>Sem kit obrigatório</strong> — agulha e linha de R$5 no armarinho. É o que você precisa.</li>
+      <li><strong>Você escolhe o ritmo</strong> — um molde rápido de 20 min no intervalo do almoço, ou uma tarde inteira numa peça maior.</li>
+      <li><strong>Peças que têm valor real</strong> — bordados feitos com esses moldes são vendidos entre R$12 e R$55 dependendo do tamanho e da categoria.</li>
+      <li><strong>Você nunca fica sem o que bordar</strong> — são mais de 200 moldes. Flores, frases, animais, datas comemorativas, miniaturas.</li>
+      <li><strong>Acesso para sempre</strong> — baixou uma vez, é seu. Sem assinatura, sem prazo.</li>
+    </ul>
+    <div class="cta-block">
+      <a class="cta" href="#oferta">BAIXAR MEUS 200 MOLDES — R$19,90</a>
+      <p class="micro">Pagamento único • Sem mensalidade • Acesso para sempre</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PROVA SOCIAL — PREENCHER COM DEPOIMENTOS REAIS ANTES DE PUBLICAR -->
+<section class="alt" id="prova">
+  <div class="wrap">
+    <div class="testis">
+      <div class="testi">[INSERIR DEPOIMENTO 1 COM NOME E RESULTADO ESPECÍFICO]</div>
+      <div class="testi">[INSERIR DEPOIMENTO 2 COM NOME E RESULTADO ESPECÍFICO]</div>
+      <div class="testi">[INSERIR DEPOIMENTO 3 COM NOME E RESULTADO ESPECÍFICO]</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. QUEBRA DE OBJEÇÕES -->
+<section class="alt">
+  <div class="wrap">
+    <div class="obj">
+      <div><h3>"Nunca bordei na vida."</h3><p>Esse pack foi feito justamente pra quem está começando. Os furos já estão marcados, a cor já está indicada. Você não precisa saber bordar pra começar — você aprende bordando.</p></div>
+      <div><h3>"Vou usar mesmo ou vai ficar parado?"</h3><p>É digital. Não ocupa espaço, não estraga, não vence. Você abre quando quiser — amanhã, semana que vem, ou daqui três meses quando bater aquela vontade de fazer algo com as mãos.</p></div>
+      <div><h3>"R$19,90 é pouco. Será que presta?"</h3><p>O preço é baixo porque é digital: sem impressão, sem frete, sem estoque. Os moldes são os mesmos que outros vendem por R$37, R$49 e até mais. A diferença é o formato de entrega.</p></div>
+      <div><h3>"E se eu não me adaptar?"</h3><p>Garantia de 5 dias. Se testar, imprimir e não gostar, você pede o reembolso e devolvo 100% do valor. Sem perguntas.</p></div>
+      <div><h3>"Conseguiria vender as peças mesmo?"</h3><p>Bordados feitos com moldes como esses são vendidos em feiras, grupos de WhatsApp, Instagram e Shopee. A faixa depende da peça — de R$12 num marcador de livro a R$55 numa peça maior.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. GARANTIA -->
+<section>
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal"><div><span>5</span><small>dias de<br>garantia</small></div></div>
+      <div>
+        <h2 style="font-size:24px;margin-bottom:12px">5 dias de garantia incondicional.</h2>
+        <p>Você recebe o pack, imprime, borda — e se por qualquer motivo não gostar, me manda uma mensagem e devolvo 100% do valor.</p>
+        <p>Sem formulário longo. Sem esperar aprovação. Sem "mas".</p>
+        <p><strong>O risco é todo meu.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. URGÊNCIA — só ativar (remover "hidden") se houver bônus com DATA real -->
+<section id="urgencia" hidden>
+  <div class="wrap">
+    <div class="urg">
+      <h2>Só até [DATA]:</h2>
+      <p>Quem comprar até [DATA] leva também o <strong>Pack Especial de Datas Comemorativas</strong> — 30 moldes extras de Natal, Páscoa, Dia das Mães e Dia dos Namorados.</p>
+      <p>Depois disso, o pack volta ao preço normal e os bônus saem da oferta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13. FAQ -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Precisa de impressora em casa?</summary><p>Não. Você pode levar o arquivo num pendrive ou mandar por e-mail pra qualquer gráfica ou copiadora do bairro. Custa centavos imprimir.</p></details>
+    <details><summary>Funciona pra quem nunca bordou?</summary><p>Sim. Os furos já estão marcados no molde — você fura os pontos e segue com a linha, um por um. Se você sabe enfiar uma agulha, já sabe usar o molde.</p></details>
+    <details><summary>Que materiais preciso ter?</summary><p>Agulha de bordado, linha de bordado e papel cartão pra imprimir. Pra furar, uma placa de cortiça ou isopor embaixo do papel. Tudo isso você encontra em armarinho e papelaria por menos de R$10.</p></details>
+    <details><summary>Como funciona o acesso?</summary><p>Assim que o pagamento for confirmado, você recebe o link de download por e-mail. É um arquivo PDF que você salva no celular, computador ou nuvem.</p></details>
+    <details><summary>Tem suporte?</summary><p>Sim. Se tiver dúvida sobre qualquer molde ou sobre como imprimir, é só mandar mensagem.</p></details>
+    <details><summary>Quais formas de pagamento?</summary><p>Pix (aprovação na hora), cartão de crédito ou boleto bancário.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Garantia de 5 dias. Pediu, devolvemos 100% do valor sem questionamento.</p></details>
+  </div>
+</section>
+
+<!-- 14. CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <p>Você não precisa de talento.<br>
+    Não precisa de curso de R$300.<br>
+    Não precisa esperar o kit chegar.</p>
+    <p>Você precisa de um molde que diga onde enfiar a agulha — e esse pack tem mais de 200 deles.</p>
+    <p class="big">R$19,90. Uma vez. Para sempre.</p>
+    <a class="cta" href="#oferta">QUERO MEU PACK AGORA — R$19,90</a>
+    <p class="micro">Acesso imediato • Garantia de 5 dias • Pagamento único</p>
+  </div>
+</section>
+
+<!-- 15. PS -->
+<section class="alt ps">
+  <div class="wrap">
+    <p><strong>PS:</strong> Se você está em dúvida, lembra da garantia: 5 dias pra testar sem risco nenhum. Se não gostar, devolvo tudo. Mas se você bordar a primeira peça e quiser continuar — e a maioria continua — você já tem mais de 200 moldes esperando.</p>
+    <p><strong>PPS:</strong> O preço de R$19,90 é o de lançamento. Não tem data pra subir, mas não tem motivo pra esperar também.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Fio &amp; Papel</strong> · Produto digital. Entrega por e-mail após a confirmação do pagamento.</p>
+    <p><a href="#">Política de Privacidade</a> • <a href="#">Termos de Uso</a></p>
+  </div>
+</footer>
+
+<div class="pop" id="popDesc" role="dialog" aria-modal="true" aria-labelledby="popT">
+  <div class="pop-box">
+    <button class="pop-x" id="popX" type="button" aria-label="Fechar">×</button>
+    <span class="tag">DESCONTO EXCLUSIVO</span>
+    <h2 id="popT">Espera! Leve o Pack Completo + Natal por menos</h2>
+    <p>Por só <strong>R$8 a mais</strong> que o Essencial, você leva também os <strong>moldes de Natal</strong> pra bordar, presentear e vender nas festas.</p>
+    <div class="pop-preco"><s>R$ 37,90</s><b>R$ 27,90</b></div>
+    <a class="cta" id="popSim" href="#">QUERO O COMPLETO POR R$27,90</a>
+    <a class="pop-nao" id="popNao" href="#">Não, quero só o Essencial (R$19,90)</a>
+  </div>
+</div>
+
+<div class="sticky" id="sticky"><a class="cta" href="#oferta">QUERO O PACK COMPLETO — R$37,90</a></div>
+
+<script>
+// === TROQUE PELOS LINKS DOS SEUS CHECKOUTS ===
+const CHECKOUT = {
+  essencial: { url: "https://SEU-CHECKOUT-ESSENCIAL", value: 19.90 },
+  combo:     { url: "https://SEU-CHECKOUT-COMBO",     value: 37.90 },
+  combo_desc:{ url: "https://SEU-CHECKOUT-COMBO-2790", value: 27.90 }   // oferta do popup
+};
+
+// repassa UTMs da URL da página pro checkout
+(function(){
+  const qs = location.search;
+  document.querySelectorAll(".js-checkout").forEach(a=>{
+    const c = CHECKOUT[a.dataset.plan];
+    a.href = c.url + (qs ? (c.url.includes("?") ? "&" + qs.slice(1) : qs) : "");
+    a.addEventListener("click",(ev)=>{
+      // quem clica no Essencial vê 1 vez a oferta do Completo por R$27,90
+      if (a.dataset.plan === "essencial" && !a.dataset.skip && popupDesconto(a.href)) { ev.preventDefault(); return; }
+      if (window.fbq) fbq("track","InitiateCheckout",{value:c.value,currency:"BRL",content_name:a.dataset.plan});
+    });
+  });
+})();
+
+function popupDesconto(hrefEssencial){
+  let visto = false;
+  try { visto = sessionStorage.getItem("fp_popup") === "1"; sessionStorage.setItem("fp_popup", "1"); } catch(e) {}
+  if (visto) return false;
+  const m = document.getElementById("popDesc");
+  const qs = location.search, c = CHECKOUT.combo_desc;
+  document.getElementById("popSim").href = c.url + (qs ? (c.url.includes("?") ? "&" + qs.slice(1) : qs) : "");
+  document.getElementById("popNao").href = hrefEssencial;
+  m.classList.add("on"); document.body.style.overflow = "hidden";
+  if (window.fbq) fbq("trackCustom","PopupDescontoVisto");
+  return true;
+}
+(function(){
+  const m = document.getElementById("popDesc"); if (!m) return;
+  const fechar = ()=>{ m.classList.remove("on"); document.body.style.overflow = ""; };
+  m.addEventListener("click", e=>{ if (e.target === m) fechar(); });
+  document.getElementById("popX").addEventListener("click", fechar);
+  document.getElementById("popSim").addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:27.90,currency:"BRL",content_name:"combo_desc"}); });
+  document.getElementById("popNao").addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:19.90,currency:"BRL",content_name:"essencial"}); });
+})();
+
+// VSL: começa mudo; ao tocar, volta pro início com som
+(function(){
+  const v = document.getElementById("vslVideo"), b = document.getElementById("vslUnmute");
+  if (!v || !b) return;
+  const p = v.play(); if (p) p.catch(()=>{});
+  b.addEventListener("click", ()=>{
+    v.currentTime = 0; v.muted = false; v.controls = true; v.play();
+    b.classList.add("off");
+    if (window.fbq) fbq("trackCustom", "VSLPlay");
+  });
+})();
+
+// vídeo de fundo do hero: versão vertical no celular, horizontal no desktop
+(function(){
+  const v = document.getElementById("heroBg"); if (!v) return;
+  const desk = window.matchMedia("(min-width: 768px)").matches;
+  v.poster = desk ? "hero/hero-desktop-poster.jpg" : "hero/hero-mobile-poster.jpg";
+  v.src = desk ? "hero/hero-desktop.mp4" : "hero/hero-mobile.mp4";
+  const p = v.play(); if (p) p.catch(()=>{});
+})();
+
+// CTA fixo no mobile depois do hero
+(function(){
+  const s = document.getElementById("sticky"), hero = document.querySelector(".hero");
+  if (!("IntersectionObserver" in window)) return;
+  const of = document.getElementById("oferta");
+  let heroVis = true, ofVis = false;
+  const upd = ()=>s.classList.toggle("on", !heroVis && !ofVis);
+  new IntersectionObserver(([e])=>{heroVis=e.isIntersecting;upd();}).observe(hero);
+  new IntersectionObserver(([e])=>{ofVis=e.isIntersecting;upd();}).observe(of);
+})();
+</script>
+</body>
+</html>
