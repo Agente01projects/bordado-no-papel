@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pedido confirmado — Fio & Papel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF6EF;--bg2:#F3E9DC;--ink:#2B211B;--muted:#6B5A4E;--terra:#B8583A;--line:#E4D5C3;--card:#FFFDF9;--ok:#4F7A4A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:28px 20px 48px}
+.ok{display:flex;align-items:center;gap:10px;background:#EAF2E7;color:var(--ok);border:1px solid #CFE0C9;border-radius:12px;padding:12px 14px;font-weight:600;font-size:15px;margin-bottom:22px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;width:66%;background:var(--terra)}
+.step{font-size:13px;color:var(--muted);margin-bottom:24px}
+h1{font-family:Fraunces,Georgia,serif;line-height:1.15;letter-spacing:-.01em;font-size:clamp(28px,7.5vw,38px);margin-bottom:14px}
+p{margin-bottom:14px}
+.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;margin:22px 0}
+.item{display:flex;gap:12px;margin-bottom:14px}
+.item:last-child{margin-bottom:0}
+.tick{flex:0 0 26px;height:26px;border-radius:50%;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.item small{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.preco{text-align:center;margin:20px 0 6px}
+.preco .de{font-size:14px;color:var(--muted)}
+.preco b{display:block;font-family:Fraunces,serif;font-size:48px;color:var(--terra);line-height:1.1}
+.preco .so{font-size:14px;color:var(--muted)}
+.btnwrap{margin-top:18px}
+[id^="kiwify-upsell-trigger"]{width:100%;font:700 17px Inter,sans-serif !important;padding:18px 16px !important;border-radius:14px !important;border:0 !important;cursor:pointer;box-shadow:0 10px 24px -10px rgba(184,88,58,.7)}
+[id^="kiwify-upsell-cancel-trigger"]{text-align:center;margin-top:16px;font-size:14px;color:var(--muted);text-decoration:underline;cursor:pointer}
+.micro{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="ok">✓ Pagamento aprovado! Seus moldes já estão liberados.</div>
+  <div class="bar"><i></i></div>
+  <div class="step">Etapa 2 de 3 — não feche esta página</div>
+
+  <h1>Seus bordados podem virar renda extra. Quer o caminho pronto?</h1>
+  <p>Muita gente começa a bordar, posta a primeira peça e logo alguém pergunta: <strong>"quanto custa?"</strong>. Aí trava: não sabe quanto cobrar nem onde oferecer.</p>
+  <p>O <strong>Kit Renda Extra</strong> responde essas duas perguntas antes que elas apareçam.</p>
+
+  <div class="card">
+    <div class="item"><span class="tick">✓</span><div><strong>Guia de Primeiras Vendas (PDF)</strong><small>Como montar seu mostruário, o que vender (marcadores, tags, cartões, lembrancinhas) e onde oferecer primeiro: WhatsApp, Instagram, feirinhas, lojinhas e escolas. Com mensagem pronta pra mandar aos contatos.</small></div></div>
+    <div class="item"><span class="tick">✓</span><div><strong>Tabela de Precificação (PDF)</strong><small>A fórmula do preço justo, passo a passo: material por peça, valor da sua hora e margem de lucro. Sem chute e sem prejuízo.</small></div></div>
+  </div>
+
+  <p class="muted" style="font-size:15px">O guia não promete faturamento: isso depende do seu tempo e da sua região. Ele mostra o caminho mais simples da primeira peça até os primeiros pedidos.</p>
+
+  <div class="preco">
+    <span class="de">Só nesta página, junto com seu pedido</span>
+    <b>R$ 17,90</b>
+    <span class="so">pagamento único • acesso na mesma área dos moldes</span>
+  </div>
+
+  <div class="btnwrap">
+    <div id="kiwify-upsell-vFiFiGS" data-upsell-url="" data-downsell-url="https://fioepapel.webrapidosite.com.br/down/" style="--kiwify-upsell-accept-bg:#B8583A;--kiwify-upsell-accept-color:#FFFFFF">
+      <button id="kiwify-upsell-trigger-vFiFiGS">SIM, QUERO O KIT RENDA EXTRA</button>
+      <div id="kiwify-upsell-cancel-trigger-vFiFiGS">Não, obrigado. Quero só os moldes.</div>
+    </div><script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
+  </div>
+  <p class="micro">Mesma garantia do seu pedido.</p>
+
+</div>
+</body>
+</html>
