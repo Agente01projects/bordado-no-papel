@@ -130,8 +130,18 @@ details p{padding:0 18px 16px;color:var(--muted)}
 .gallery figure{flex:0 0 auto;scroll-snap-align:center;margin:0}
 .gallery img{display:block;height:230px;width:auto;border-radius:16px;box-shadow:0 14px 30px -18px rgba(43,33,27,.55)}
 .gallery figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
-.gal-hint{text-align:center;font-size:13px;color:var(--muted);margin-top:4px}
-@media(min-width:768px){.gallery img{height:380px}.gal-hint{display:none}}
+.gal-wrap{position:relative;max-width:1100px;margin:0 auto}
+.gal-btn{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 16px -6px rgba(0,0,0,.45)}
+.gal-btn.prev{left:8px}.gal-btn.next{right:8px}
+.gallery img{cursor:zoom-in}
+.gal-hint{display:block;margin:6px auto 0;background:none;border:0;font:inherit;font-size:14px;font-weight:600;color:var(--terra);cursor:pointer;padding:8px 14px}
+@media(min-width:768px){.gallery img{height:380px}}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(20,15,12,.92);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;border-radius:12px}
+.lb p{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-size:15px}
+.lb button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:24px;cursor:pointer}
+a.cats{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}
 .pop{position:fixed;inset:0;z-index:50;background:rgba(43,33,27,.6);display:none;align-items:center;justify-content:center;padding:18px}
 .pop.on{display:flex;animation:popIn .25s ease}
 @keyframes popIn{from{opacity:0}to{opacity:1}}
@@ -211,29 +221,25 @@ fbq('init','1941241393985747');fbq('track','PageView');
     <h2>Escolha seu pack:</h2>
 
     <div class="offer plan featured">
-      <span class="tag">PACK COMPLETO + NATAL</span>
-      <span class="promo-tag">🎄 PROMOÇÃO EXCLUSIVA FIM DE ANO</span>
-      <div class="item"><span class="tick">✓</span><div><strong>Pack com +200 moldes de bordado no papel (PDF)</strong><small>Flores e natureza • Palavras e frases • Animais • Datas comemorativas • Marcadores de livro • Miniaturas</small></div></div>
-      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Kit de Fotos com Celular</strong><small>Como fotografar bordados pra vender mais online</small></div></div>
-      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Bordados pra Natal</strong><small>Moldes temáticos de Natal pra bordar, presentear e vender na época mais forte do ano</small></div></div>
+      <span class="tag">PACK ESSENCIAL</span>
+      <div class="item"><span class="tick">✓</span><div><strong>Pack com +200 moldes de bordado no papel (PDF)</strong><small><a class="cats" href="#galeria">Flores e natureza • Palavras e frases • Animais • Datas comemorativas • Marcadores de livro • Miniaturas</a></small></div></div>
       <div class="price">
-        <div class="val-de">de <s>R$&nbsp;117,90</s> por</div>
-        <div class="val">R$ 37,90</div>
+        <div class="val">R$ 19,90</div>
         <div class="det">Pagamento único • Pix, cartão ou boleto<br>Acesso imediato após a confirmação</div>
-        <a class="cta js-checkout" data-plan="combo" href="#">QUERO O PACK COMPLETO</a>
+        <a class="cta js-checkout" data-plan="essencial" href="#">QUERO O PACK ESSENCIAL</a>
         <p class="micro">Garantia de 5 dias</p>
       </div>
     </div>
 
     <div class="offer plan">
-      <span class="tag">PACK ESSENCIAL</span>
-      <span class="promo-tag">🎄 PROMOÇÃO EXCLUSIVA FIM DE ANO</span>
-      <div class="item"><span class="tick">✓</span><div><strong>Pack com +200 moldes de bordado no papel (PDF)</strong><small>Flores e natureza • Palavras e frases • Animais • Datas comemorativas • Marcadores de livro • Miniaturas</small></div></div>
+      <span class="tag">PACK COMPLETO + NATAL</span>
+      <div class="item"><span class="tick">✓</span><div><strong>Pack com +200 moldes de bordado no papel (PDF)</strong><small><a class="cats" href="#galeria">Flores e natureza • Palavras e frases • Animais • Datas comemorativas • Marcadores de livro • Miniaturas</a></small></div></div>
+      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Kit de Fotos com Celular</strong><small>Como fotografar bordados pra vender mais online</small></div></div>
+      <div class="item"><span class="tick">✓</span><div><strong>Bônus — Bordados pra Natal</strong><small>Moldes temáticos de Natal pra bordar, presentear e vender na época mais forte do ano</small></div></div>
       <div class="price">
-        <div class="val-de">de <s>R$&nbsp;69,90</s> por</div>
-        <div class="val">R$ 19,90</div>
+        <div class="val">R$ 37,90</div>
         <div class="det">Pagamento único • Pix, cartão ou boleto<br>Acesso imediato após a confirmação</div>
-        <a class="cta cta-ghost js-checkout" data-plan="essencial" href="#">QUERO O PACK ESSENCIAL</a>
+        <a class="cta cta-ghost js-checkout" data-plan="combo" href="#">QUERO O PACK COMPLETO</a>
         <p class="micro">Garantia de 5 dias</p>
       </div>
     </div>
@@ -282,17 +288,21 @@ fbq('init','1941241393985747');fbq('track','PageView');
 </section>
 
 <!-- GALERIA DE PEÇAS -->
-<section class="gal-sec">
+<section class="gal-sec" id="galeria">
   <div class="wrap">
     <h2>Veja o que dá pra fazer com os moldes:</h2>
   </div>
-  <div class="gallery">
+  <div class="gal-wrap">
+  <button class="gal-btn prev" type="button" aria-label="Anterior">‹</button>
+  <div class="gallery" id="gal">
     <figure><img src="img/peca1.webp" width="1100" height="733" alt="Tag de papel bordada com flores lilás e vermelha" loading="lazy"><figcaption>Tag floral</figcaption></figure>
     <figure><img src="img/peca3.webp" width="1100" height="733" alt="Cartão de papel bordado com a palavra Gratidão" loading="lazy"><figcaption>Cartão "Gratidão"</figcaption></figure>
     <figure><img src="img/peca2.webp" width="733" height="1100" alt="Marcador de livro bordado com galho de folhas em tons de outono" loading="lazy"><figcaption>Marcador de outono</figcaption></figure>
     <figure><img src="img/peca4.webp" width="1100" height="733" alt="Marcador de livro bordado com flores do campo" loading="lazy"><figcaption>Marcador flores do campo</figcaption></figure>
   </div>
-  <p class="gal-hint">Arraste pro lado →</p>
+  <button class="gal-btn next" type="button" aria-label="Próxima">›</button>
+  </div>
+  <button class="gal-hint" type="button" id="galMais">Ver mais peças →</button>
 </section>
 
 <!-- 7. BENEFÍCIOS -->
@@ -418,7 +428,8 @@ fbq('init','1941241393985747');fbq('track','PageView');
   </div>
 </div>
 
-<div class="sticky" id="sticky"><a class="cta" href="#oferta">QUERO O PACK COMPLETO — R$37,90</a></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button type="button" id="lbX" aria-label="Fechar">×</button><img id="lbImg" alt=""><p id="lbCap"></p></div>
+<div class="sticky" id="sticky"><a class="cta" href="#oferta">QUERO MEUS 200 MOLDES — R$19,90</a></div>
 
 <script>
 // === TROQUE PELOS LINKS DOS SEUS CHECKOUTS ===
@@ -461,6 +472,26 @@ function popupDesconto(hrefEssencial){
   document.getElementById("popX").addEventListener("click", fechar);
   document.getElementById("popSim").addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:27.90,currency:"BRL",content_name:"combo_desc"}); });
   document.getElementById("popNao").addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:19.90,currency:"BRL",content_name:"essencial"}); });
+})();
+
+// Galeria: setas, botão "ver mais" e ampliar ao tocar
+(function(){
+  const g=document.getElementById("gal"); if(!g) return;
+  const passo=()=>Math.max(200,g.clientWidth*0.8);
+  const ir=d=>g.scrollBy({left:d*passo(),behavior:"smooth"});
+  document.querySelector(".gal-btn.prev").addEventListener("click",()=>ir(-1));
+  document.querySelector(".gal-btn.next").addEventListener("click",()=>ir(1));
+  document.getElementById("galMais").addEventListener("click",()=>{
+    if(g.scrollLeft+g.clientWidth>=g.scrollWidth-8) g.scrollTo({left:0,behavior:"smooth"}); else ir(1);
+  });
+  const lb=document.getElementById("lb"), li=document.getElementById("lbImg"), lc=document.getElementById("lbCap");
+  const fechar=()=>{lb.classList.remove("on");document.body.style.overflow="";};
+  g.querySelectorAll("figure").forEach(f=>{
+    const im=f.querySelector("img");
+    im.addEventListener("click",()=>{li.src=im.currentSrc||im.src;li.alt=im.alt;lc.textContent=(f.querySelector("figcaption")||{}).textContent||"";lb.classList.add("on");document.body.style.overflow="hidden";});
+  });
+  lb.addEventListener("click",fechar);
+  document.addEventListener("keydown",e=>{if(e.key==="Escape") fechar();});
 })();
 
 // VSL: começa mudo; ao tocar, volta pro início com som
